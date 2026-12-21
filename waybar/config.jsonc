@@ -1,0 +1,26 @@
+{
+    "layer": "top",
+    "position": "bottom",
+    "height": 48,
+    "margin-bottom": 8,
+    "exclusive": false,
+    "passthrough": false,
+
+    "modules-center": ["wlr/taskbar"],
+
+    "wlr/taskbar": {
+        "format": "{icon}",
+        "icon-size": 28,
+        "icon-theme": "Papirus",
+        "tooltip-format": "{title}",
+        "on-click": "activate",
+        "on-click-middle": "close",
+        "ignore-list": [
+            "Alacritty",
+            "kitty"
+        ],
+        "app_ids-mapping": {
+            "steam_app_default": "Steam"
+        }
+    }
+}

@@ -1,0 +1,29 @@
+[general]
+framerate = 60
+bars = 18
+bar_width = 3
+bar_spacing = 2
+
+[input]
+method = pipewire
+source = auto
+
+[output]
+method = ncurses
+style = stereo
+
+[color]
+gradient = 1
+gradient_color_1 = '#cba6f7'
+gradient_color_2 = '#b4befe'
+gradient_color_3 = '#89b4fa'
+
+# Atur terminal Cava agar melayang transparan di background desktop
+windowrulev2 = float, class:^(cava_bg)$
+windowrulev2 = pin, class:^(cava_bg)$
+windowrulev2 = noborder, class:^(cava_bg)$
+windowrulev2 = noshadow, class:^(cava_bg)$
+windowrulev2 = nofocus, class:^(cava_bg)$
+windowrulev2 = opacity 0.85 0.85, class:^(cava_bg)$
+windowrulev2 = size 260 300, class:^(cava_bg)$
+windowrulev2 = move 80 500, class:^(cava_bg)$

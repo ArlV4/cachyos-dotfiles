@@ -1,0 +1,4 @@
+[Config]
+save_dir=/home/rylmi/Pictures/Screenshots
+save_filename_format=screenshot-%Y%m%d-%H%M%S.png
+early_exit=true
