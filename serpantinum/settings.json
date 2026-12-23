@@ -1,0 +1,242 @@
+{
+  "general": {
+    "language": "en",
+    "avatarPath": "/home/rylmi/Pictures/Wallpapers/wallhaven-dpdy2l_1920x1200.png",
+    "muteSfx": false,
+    "autoUpdate": true,
+    "weatherInterval": 30,
+    "weatherUnit": "metric",
+    "location": {
+      "ip": "2404:c0:ba03:5385:2991:fd3f:3a81:ca0",
+      "latitude": -7.95222,
+      "longitude": 110.34861,
+      "city": "Pundong",
+      "region": "Yogyakarta",
+      "region_code": "YO",
+      "country_name": "Indonesia",
+      "country_code": "ID",
+      "postal": null,
+      "timezone": "Asia/Jakarta",
+      "utc_offset": "+0700",
+      "currency": "IDR",
+      "languages": "id,en,nl,jv",
+      "asn": "AS23693",
+      "org": "PT. Telekomunikasi Selular",
+      "source": "ipapi.co",
+      "updated_at": 1797855215
+    },
+    "sfxVolume": 61,
+    "screenshotCaptureOnRelease": true
+  },
+  "syspanel": {
+    "clipExpandProgress": 0,
+    "clipExpanded": false,
+    "clipState": 1
+  },
+  "bar": {
+    "position": "left",
+    "width": 100,
+    "height": 37,
+    "opacity": 100,
+    "style": "solid",
+    "time": {
+      "format": "HH:mm:ss"
+    },
+    "autohide": false,
+    "autohideTimeout": 1000,
+    "modules": {
+      "left": [
+        "left",
+        "focus",
+        "workspaces",
+        "media",
+        "vis"
+      ],
+      "center": [
+        [
+          "timedate",
+          "info",
+          "weather",
+          "sysmon",
+          "mic"
+        ]
+      ],
+      "right": [
+        "tray",
+        [
+          "kb",
+          "wifi",
+          "bt",
+          "vol",
+          "bat"
+        ]
+      ]
+    },
+    "groupColors": {
+      "g_timedate": "#b1c5ff",
+      "g_kb": "#593d59"
+    },
+    "distinctPills": true
+  },
+  "theme": {
+    "fontFamily": "Adwaita Mono",
+    "borderRadius": 10,
+    "activePreset": "Matugen",
+    "matugen": true,
+    "mode": "dark",
+    "colors": {
+      "base": "#000000",
+      "blue": "#ffffff",
+      "crust": "#000000",
+      "green": "#ffffff",
+      "mantle": "#050505",
+      "maroon": "#808080",
+      "mauve": "#d0d0d0",
+      "overlay0": "#5a5a5a",
+      "overlay1": "#7a7a7a",
+      "overlay2": "#9a9a9a",
+      "peach": "#cccccc",
+      "pink": "#e0e0e0",
+      "red": "#a0a0a0",
+      "sapphire": "#e0e0e0",
+      "subtext0": "#a0a0a0",
+      "subtext1": "#c0c0c0",
+      "surface0": "#1a1a1a",
+      "surface1": "#2a2a2a",
+      "surface2": "#3a3a3a",
+      "teal": "#c0c0c0",
+      "text": "#ffffff",
+      "yellow": "#ffffff"
+    }
+  },
+  "idle": {
+    "enabled": true,
+    "actions": {
+      "dim": {
+        "id": "dim",
+        "timeout": 150,
+        "enabled": true,
+        "respectInhibitors": true,
+        "mprisInhibit": true,
+        "command": "",
+        "resumeCommand": "",
+        "isCustom": false
+      },
+      "dpms": {
+        "id": "dpms",
+        "timeout": 450,
+        "enabled": true,
+        "respectInhibitors": true,
+        "mprisInhibit": true,
+        "command": "",
+        "resumeCommand": "",
+        "isCustom": false
+      },
+      "lock": {
+        "id": "lock",
+        "timeout": 300,
+        "enabled": true,
+        "respectInhibitors": true,
+        "mprisInhibit": true,
+        "command": "",
+        "resumeCommand": "",
+        "isCustom": false
+      },
+      "suspend": {
+        "id": "suspend",
+        "timeout": 600,
+        "enabled": true,
+        "respectInhibitors": true,
+        "mprisInhibit": true,
+        "command": "",
+        "resumeCommand": "",
+        "isCustom": false
+      }
+    }
+  },
+  "notifications": {
+    "dnd": false,
+    "position": "top right",
+    "sound": true,
+    "soundFile": "/home/rylmi/.local/share/serpantinum/versions/2.7.4-67cd8e576b1d/src/assets/sounds/notifications/Botanica.wav",
+    "horizontalPosition": 95,
+    "verticalPosition": 5,
+    "overrideAppTimeouts": false,
+    "defaultStyle": "material"
+  },
+  "display": {
+    "monitors": {
+      "eDP-1": {
+        "enabled": false,
+        "scale": 1
+      }
+    }
+  },
+  "dock": {
+    "enabled": true,
+    "position": "right",
+    "onTop": true,
+    "elementSize": 50,
+    "floating": true,
+    "background": true,
+    "exclusive": true,
+    "autohide": false,
+    "smartAutohide": true,
+    "autohideTimeout": 1000,
+    "editing": false,
+    "apps": [
+      {
+        "name": "Kitty",
+        "comment": "Fast, feature-rich, GPU based terminal",
+        "desktop_id": "kitty",
+        "icon": "kitty"
+      },
+      {
+        "name": "Files",
+        "comment": "Access and organize files",
+        "desktop_id": "ski",
+        "icon": "ski"
+      },
+      {
+        "name": "Visual Studio Code",
+        "comment": "Code Editing. Redefined.",
+        "desktop_id": "com.microsoft.VSCode",
+        "icon": "vscode"
+      },
+      {
+        "name": "Brave",
+        "comment": "Access the Internet",
+        "desktop_id": "brave-browser",
+        "icon": "brave-desktop"
+      },
+      {
+        "name": "WhatsApp Web",
+        "comment": "Log in to WhatsApp Web for simple, reliable and private messaging on your desktop. Send and receive messages and files with ease, all for free.",
+        "desktop_id": "FFPWA-01MAERM5MCXEF0JX766QXBYGA3",
+        "icon": "FFPWA-01MAERM5MCXEF0JX766QXBYGA3"
+      }
+    ],
+    "overrideBoundsCorrection": true,
+    "enableScrolling": false,
+    "visibleElements": 7,
+    "scrollingElements": 7,
+    "maxVisibleElements": 7,
+    "maxElements": 7,
+    "hoverScale": 120,
+    "cascadeScale": false,
+    "iconsOnly": false,
+    "focusRunning": true,
+    "showRunningIndicators": true,
+    "showRunningApps": false,
+    "runningScope": "auto"
+  },
+  "wallpaperDir": "/home/rylmi/Pictures/Wallpapers/custom",
+  "lockscreen": {
+    "promptBackdropMode": "desktop"
+  },
+  "launcher": {
+    "position": "top",
+    "appLayout": "list"
+  }
+}
+
