@@ -1,0 +1,6 @@
+singleton Config 1.0 Config.qml
+singleton Theme 1.0 Theme.qml
+singleton IslandState 1.0 IslandState.qml
+ShelfTab 1.0 ShelfTab.qml
+ReminderTab 1.0 ReminderTab.qml
+QuickTab 1.0 QuickTab.qml
